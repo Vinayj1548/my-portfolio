@@ -1,4 +1,4 @@
-# John Doe - Developer Portfolio
+# Vinay Jangid - Developer Portfolio
 
 A modern, production-ready developer portfolio website built with Next.js 14, TypeScript, Tailwind CSS, and Framer Motion.
 
