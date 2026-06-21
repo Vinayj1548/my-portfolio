@@ -28,56 +28,56 @@ export const projects: Project[] = [
     featured: true,
   },
 
-  {
-    id: "project-2",
-    title: "gvapp - Government Jobs Portal Analyzer",
-    description:
-      "A web application that aggregates and analyzes government job postings",
-    longDescription:
-      "This project aggregates government job postings from various sources, providing users with insights and analytics on job trends, salaries, and requirements, helping job seekers make informed decisions.",
-    image: "/images/project-2.jpg",
-    technologies: [
-      "Next.js",
-      "TypeScript",
-      "Node.js",
-      "Express.js",
-      "MongoDB",
-      "JWT",
-      "Python",
-      "FastAPI",
-      "Tailwind CSS",
-      "Chart.js",
-    ],
-    github: "https://github.com/johndoe/analyticx",
-    live: "https://analyticx-demo.vercel.app",
-    featured: true,
-  },
+  // {
+  //   id: "project-2",
+  //   title: "gvapp - Government Jobs Portal Analyzer",
+  //   description:
+  //     "A web application that aggregates and analyzes government job postings",
+  //   longDescription:
+  //     "This project aggregates government job postings from various sources, providing users with insights and analytics on job trends, salaries, and requirements, helping job seekers make informed decisions.",
+  //   image: "/images/project-2.jpg",
+  //   technologies: [
+  //     "Next.js",
+  //     "TypeScript",
+  //     "Node.js",
+  //     "Express.js",
+  //     "MongoDB",
+  //     "JWT",
+  //     "Python",
+  //     "FastAPI",
+  //     "Tailwind CSS",
+  //     "Chart.js",
+  //   ],
+  //   github: "https://github.com/johndoe/analyticx",
+  //   live: "https://analyticx-demo.vercel.app",
+  //   featured: true,
+  // },
 
-  {
-    id: "project-3",
-    title: "pvapp - Government Schemes Eligibility Checker",
-    description:
-      "A web application for checking eligibility for government schemes",
-    longDescription:
-      "pvapp helps users determine their eligibility for various government schemes based on their profile and criteria.",
-    image: "/images/project-3.jpg",
-    technologies: [
-      "Next.js",
-      "TypeScript",
-      "Node.js",
-      "Express.js",
-      "MongoDB",
-      "Redis",
-      "JWT",
-      "Python",
-      "FastAPI",
-      "Tailwind CSS",
-      "Gemini API",
-    ],
-    github: "https://github.com/johndoe/codesync",
-    live: "https://codesync-demo.vercel.app",
-    featured: true,
-  },
+  // {
+  //   id: "project-3",
+  //   title: "pvapp - Government Schemes Eligibility Checker",
+  //   description:
+  //     "A web application for checking eligibility for government schemes",
+  //   longDescription:
+  //     "pvapp helps users determine their eligibility for various government schemes based on their profile and criteria.",
+  //   image: "/images/project-3.jpg",
+  //   technologies: [
+  //     "Next.js",
+  //     "TypeScript",
+  //     "Node.js",
+  //     "Express.js",
+  //     "MongoDB",
+  //     "Redis",
+  //     "JWT",
+  //     "Python",
+  //     "FastAPI",
+  //     "Tailwind CSS",
+  //     "Gemini API",
+  //   ],
+  //   github: "https://github.com/johndoe/codesync",
+  //   live: "https://codesync-demo.vercel.app",
+  //   featured: true,
+  // },
 ];
 
 export const experiences: Experience[] = [

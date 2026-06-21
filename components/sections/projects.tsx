@@ -4,6 +4,7 @@ import { useState } from "react"
 import { motion, AnimatePresence } from "framer-motion"
 import { ExternalLink, Github } from "lucide-react"
 import { projects } from "@/data"
+import Image from "next/image"
 
 const containerVariants = {
   hidden: { opacity: 0 },
@@ -118,9 +119,15 @@ export function ProjectsSection() {
                           animate={{ backgroundPosition: ["0% 0%", "100% 100%"] }}
                           transition={{ duration: 15, repeat: Infinity }}
                         >
-                          <p className="text-muted-foreground font-semibold group-hover:text-primary transition-soft">
-                            Project Image
-                          </p>
+                          <Image
+                            fill
+                            preload={false}
+                            loading="eager"
+                            src={project.image}
+                            alt={project.title}
+                            className="object-cover"
+                            sizes="(max-width: 768px) 100vw, 33vw"
+                          />
                         </motion.div>
                         {project.featured && (
                           <motion.div

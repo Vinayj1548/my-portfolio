@@ -94,7 +94,7 @@ export function Footer() {
           </p>
           <button
             onClick={scrollToTop}
-            className="flex items-center gap-2 px-4 py-2 rounded-lg bg-muted hover:bg-muted/80 text-muted-foreground hover:text-foreground transition-colors text-sm"
+            className="flex items-center gap-2 px-4 py-2 rounded-lg bg-muted hover:bg-muted/80 text-foreground transition-colors text-sm"
           >
             Back to top <ArrowUp size={16} />
           </button>
