@@ -28,30 +28,29 @@ export const projects: Project[] = [
     featured: true,
   },
 
-  // {
-  //   id: "project-2",
-  //   title: "gvapp - Government Jobs Portal Analyzer",
-  //   description:
-  //     "A web application that aggregates and analyzes government job postings",
-  //   longDescription:
-  //     "This project aggregates government job postings from various sources, providing users with insights and analytics on job trends, salaries, and requirements, helping job seekers make informed decisions.",
-  //   image: "/images/project-2.jpg",
-  //   technologies: [
-  //     "Next.js",
-  //     "TypeScript",
-  //     "Node.js",
-  //     "Express.js",
-  //     "MongoDB",
-  //     "JWT",
-  //     "Python",
-  //     "FastAPI",
-  //     "Tailwind CSS",
-  //     "Chart.js",
-  //   ],
-  //   github: "https://github.com/johndoe/analyticx",
-  //   live: "https://analyticx-demo.vercel.app",
-  //   featured: true,
-  // },
+  {
+    id: "project-2",
+    title: "gvapp - Government Jobs Portal Analyzer [Currently Working On]",
+    description:
+      "A web application that aggregates and analyzes government job postings",
+    longDescription:
+      "This project aggregates government job postings from various sources, providing users with insights and analytics on job trends, salaries, and requirements, helping job seekers make informed decisions.",
+    image: "/images/project-2.jpg",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "JWT",
+      "Python",
+      "FastAPI",
+      "Tailwind CSS",
+    ],
+    github: "https://github.com/Vinayj1548/sarkariAI.git",
+    live: "https://github.com/Vinayj1548/sarkariAI.git",
+    featured: true,
+  },
 
   // {
   //   id: "project-3",
