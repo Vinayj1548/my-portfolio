@@ -23,8 +23,8 @@ export const projects: Project[] = [
       "Express.js",
       "Tailwind CSS",
     ],
-    github: "https://github.com/johndoe/taskflow",
-    live: "https://taskflow-demo.vercel.app",
+    github: "https://github.com/Vinayj1548/social-media-chat-app.git",
+    live: "https://social-media-chat-app-gilt.vercel.app/",
     featured: true,
   },
 
